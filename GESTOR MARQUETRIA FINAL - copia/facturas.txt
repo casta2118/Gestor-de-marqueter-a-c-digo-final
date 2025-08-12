@@ -1,0 +1,19 @@
+Cliente: diego (ID: 4513967)
+Descripción: interna
+Medidas: 60x 90
+Medio de Pago: efectivo
+
+Factura ID: 3
+Cliente: estaban castro (ID: 10093219593)
+Descripción: interna
+Cantidad: 4
+Medidas: 60 x 90
+Medio de Pago: efectivo
+
+Factura ID: 4
+Cliente: esteban (ID: 111)
+Descripción: Interna
+Cantidad: 1
+Medidas: 60x90
+Medio de Pago: efectivo
+
